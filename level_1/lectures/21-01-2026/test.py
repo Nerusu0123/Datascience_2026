@@ -1,0 +1,6 @@
+name_1 = input("enter your first name")
+name_2 =input("enter your second name")
+name_3  =input("enter your third  name")
+name_4  =input("enter your fourth  name")
+# print(name_1,name_2,name_3,name_4,sep ='\n')
+print(type(name_4))

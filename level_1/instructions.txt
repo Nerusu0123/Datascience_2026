@@ -1,0 +1,53 @@
+#install python in uv
+uv python install 3.12
+
+#pin python i want to work with 
+uv python pin 3.12
+
+#start python in terminal (means python is active in that terminal)
+uv run python code.py
+
+# after if want to exit
+exit()
+
+#command to create environment
+uv venv
+uv venv level-1-env (name is levle-1-env)
+
+#command to activate Scripts
+.venv\Scripts\activate
+level-1-env\Scripts\activate
+
+#working wiht ipynb
+#install jupyter + ipykernel using uv
+uv pip install --upgrade pip
+uv pip install jupyter ipykernel
+
+#Register Kernel
+python -m ipykernel install --user --name uv_venv --display-name "Python (uv_venv)"
+uv_venv is name of enviornment you can rename accordingly
+
+#Restart vs code
+select kernel and run
+
+
+
+
+17-01-2026
+
+#after creating environment to check venv path
+in venv file go to pyvenv.cfg you can see the path select that kernel
+
+#print
+basically prints the output in .py code and .ipynb
+
+#function used to create directory
+mkdir lecture
+
+#function used to create files inside a folder
+go to folder path 
+type nul >code.txt --created txt file
+type nul >day.ipynb - creates ipynb file
+type nul >teat,py - creates py file
+
+

@@ -1,0 +1,4 @@
+how to call a python script into another script
+is file operation is like file handiling
+read,write,edit,close
+store information
