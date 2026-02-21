@@ -50,4 +50,10 @@ print("try except block ended")
     #else will when all try run and it is succesful instead of giving so many prints in try to know executed or not we will know by else 
 #finally:
     #run in all cases
-   
+    
+    
+#python basically gives the error . we basically catch the error eith except blocks
+
+#if wwe want to throw an error instead of python and then we catch through except
+#with raise mention the except block we need to mention this as e (eroor)
+
